@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 # 输出路径固定在项目根目录的 data/raw_products.csv（不受当前工作目录影响）
-OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "raw_products.csv"
+OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "raw_parts.csv"
 FIELDNAMES: tuple[str, ...] = (
     "sku",
     "title",
